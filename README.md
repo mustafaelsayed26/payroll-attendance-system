@@ -1,5 +1,25 @@
 # Payroll & Attendance System
 
+## Payroll done in minutes, not days
+**From attendance to net salary — automatically.** Enter days, late minutes and overtime hours, and the sheet calculates deductions, overtime and the exact amount to pay each employee.
+
+- No more hand-calculating absence, lateness and overtime for every employee
+- One clear payroll total ready for bank transfer, with every deduction explained
+- Advances and other deductions tracked per employee — nothing gets forgotten
+- Fewer salary disputes: every employee can see exactly how their pay was built
+
+**Who is it for?** Small and medium businesses and accountants who run monthly payroll in Excel and want it fast, clear and defensible.
+
+## المرتبات تخلص في دقائق، مش أيام
+**من الحضور لصافي المرتب — تلقائيًا.** اكتب أيام الغياب ودقائق التأخير وساعات الأوفرتايم، والشيت يحسب الخصومات والأوفرتايم والمبلغ المستحق لكل موظف بالظبط.
+
+- وداعًا لحساب الغياب والتأخير والأوفرتايم يدويًا لكل موظف
+- إجمالي مرتبات واحد واضح جاهز للتحويل البنكي، وكل خصم مفسّر
+- السلف والخصومات الأخرى متابعة لكل موظف — مفيش حاجة بتتنسي
+- نزاعات مرتبات أقل: كل موظف شايف مرتبه اتبنى إزاي بالظبط
+
+**لمن هذا القالب؟** للشركات الصغيرة والمتوسطة والمحاسبين اللي بيعملوا المرتبات شهريًا على إكسل وعايزينها سريعة وواضحة وقابلة للدفاع.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
